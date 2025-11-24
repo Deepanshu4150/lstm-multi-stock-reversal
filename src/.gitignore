@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+data/
+models/
+*.h5
+*.ckpt
+*.log
+.DS_Store
